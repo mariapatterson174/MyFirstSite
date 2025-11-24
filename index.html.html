@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Мария Пэттерсон — Репетитор английского</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue-1:#0ea5e9; /* bright sky */
+      --blue-2:#0369a1; /* deep blue */
+      --green-1:#10b981; /* mint */
+      --green-2:#059669; /* emerald */
+      --bg:#f7feff;
+      --card:#ffffff;
+      --glass: rgba(255,255,255,0.75);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(135deg,var(--bg),#e8fbf7 60%);color:#083344;line-height:1.45}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header / Hero */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:14px;background:linear-gradient(135deg,var(--blue-1),var(--green-1));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;box-shadow:0 6px 20px rgba(5,102,84,0.12)}
+    .brand h1{margin:0;font-size:20px}
+    .brand p{margin:0;font-size:13px;opacity:0.9}
+    nav a{margin-left:18px;color:var(--blue-2);text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:26px}
+    .hero-card{background:linear-gradient(180deg,var(--card),#f6fffd);padding:34px;border-radius:18px;box-shadow:0 10px 30px rgba(3,105,161,0.08);backdrop-filter:blur(6px)}
+    .kicker{display:inline-block;padding:8px 12px;border-radius:999px;background:linear-gradient(90deg,var(--green-1),var(--blue-1));color:white;font-weight:700;font-size:13px}
+    h2{font-size:32px;margin:12px 0 8px}
+    .lead{font-size:16px;color:#044554;margin-bottom:18px}
+
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--blue-1),var(--blue-2));color:white;box-shadow:0 8px 30px rgba(14,165,233,0.18)}
+    .btn-ghost{background:transparent;border:2px solid rgba(3,105,161,0.12);color:var(--blue-2)}
+
+    .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+    .info{background:var(--glass);padding:12px;border-radius:12px;text-align:center}
+    .info strong{display:block;font-size:18px}
+    .info span{display:block;font-size:13px;color:#065a63}
+
+    /* Right column card */
+    .right-card{background:linear-gradient(135deg,rgba(16,185,129,0.08),rgba(14,165,233,0.06));padding:20px;border-radius:14px}
+    .photo{width:100%;height:220px;border-radius:12px;background:linear-gradient(180deg,var(--blue-1),var(--green-1));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:22px}
+    .quick{margin-top:12px}
+    .pill{display:inline-block;padding:7px 10px;border-radius:999px;background:white;font-weight:700;margin-right:8px}
+
+    /* Sections */
+    section{margin-top:36px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:white;padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(3,105,161,0.04)}
+    .card h3{margin:0 0 8px}
+    .muted{color:#06606a;font-size:14px}
+
+    /* Testimonials */
+    .testi{display:flex;gap:12px;align-items:center}
+    .avatar{width:56px;height:56px;border-radius:12px;background:linear-gradient(90deg,var(--green-2),var(--blue-2));color:white;display:flex;align-items:center;justify-content:center;font-weight:800}
+
+    footer{margin-top:48px;padding:22px;border-radius:12px;background:linear-gradient(90deg,#fff,#f3ffff);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      nav{display:none}
+      .container{padding:18px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">MP</div>
+        <div>
+          <h1>Мария Пэттерсон</h1>
+          <p>Репетитор английского — более 10 лет опыта</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#services">Услуги</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-card">
+        <span class="kicker">Индивидуально • Групповые • Подготовка к экзаменам</span>
+        <h2>Я помогу вам заговорить по‑английски уверенно</h2>
+        <p class="lead">Приватные и групповые занятия с упором на разговорную практику, грамматику и результаты. Подготовка к экзаменам, успешная сдача и рост баллов.</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">Записаться на пробное занятие</a>
+          <a class="btn btn-ghost" href="#services">Узнать подробнее</a>
+        </div>
+
+        <div class="info-grid" aria-hidden>
+          <div class="info"><strong>10+</strong><span>лет опыта</span></div>
+          <div class="info"><strong>Индивидуально</strong><span>персональные планы</span></div>
+          <div class="info"><strong>Группы</strong><span>до 6 человек</span></div>
+        </div>
+      </div>
+
+      <aside class="right-card">
+        <div class="photo">Фото Марии</div>
+        <div class="quick">
+          <div style="margin-top:12px"><span class="pill">Нативный уровень</span><span class="pill">Онлайн / Офлайн</span></div>
+          <p class="muted" style="margin-top:12px">Занятия адаптируются под возраст и цели: школьники, студенты, взрослые — говорим уверенно и работаем на результат.</p>
+        </div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="card">
+        <h3>Обо мне</h3>
+        <p class="muted">Привет — я Мария Пэттерсон, репетитор английского языка с более чем 10‑летним опытом. Мои ученики повышают уверенность в разговоре, стабильно улучшают оценки и успешно сдают экзамены. Работаю через интересные практические задания, игры и реальные диалоги.</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <h3 style="margin-bottom:10px">Услуги</h3>
+      <div class="cards">
+        <div class="card">
+          <h3>Индивидуальные занятия</h3>
+          <p class="muted">Персональная программа, гибкий график, интенсивность по желанию.</p>
+        </div>
+        <div class="card">
+          <h3>Групповые курсы</h3>
+          <p class="muted">Небольшие группы (до 6 чел.) — больше обсуждений, разговорной практики и работ в паре.</p>
+        </div>
+        <div class="card">
+          <h3>Подготовка к экзаменам</h3>
+          <p class="muted">Тренировки по форматам, стратегиям экзамена, разбор типичных заданий и контроль времени.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h3 style="margin-bottom:10px">Отзывы</h3>
+      <div class="card testi">
+        <div class="avatar">A</div>
+        <div>
+          <strong>Анна, 17 лет</strong>
+          <p class="muted">"Мария помогла мне поднять уверенность перед экзаменом — результат: +18 баллов! Уроки были увлекательными и понятными."</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3 style="margin-bottom:10px">Контакты</h3>
+      <div class="card">
+        <p class="muted">Записаться на пробное занятие или задать вопрос — напишите мне:</p>
+        <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <input type="text" name="Имя" placeholder="Ваше имя" style="flex:1;padding:10px;border-radius:8px;border:1px solid #e6f6f5">
+            <input type="email" name="Email" placeholder="Email" style="flex:1;min-width:220px;padding:10px;border-radius:8px;border:1px solid #e6f6f5">
+          </div>
+          <textarea name="Сообщение" placeholder="Коротко о цели/вопросе" style="width:100%;margin-top:10px;padding:10px;border-radius:8px;border:1px solid #e6f6f5" rows="4"></textarea>
+          <div style="margin-top:10px">
+            <button class="btn btn-primary" type="submit">Отправить сообщение</button>
+            <a class="btn btn-ghost" href="tel:+000000000">Позвонить</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Мария Пэттерсон</strong>
+        <div style="font-size:13px;color:#055a61">Репетитор английского — индивидуально и в группах</div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-size:13px;color:#065a63">Следите в соцсетях</div>
+        <div style="margin-top:8px">@maria.english</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
